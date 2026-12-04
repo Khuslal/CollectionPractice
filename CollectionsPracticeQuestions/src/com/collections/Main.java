@@ -16,5 +16,6 @@ public class Main {
 		alc.removeListByValue(2);
 		alc.printList();
 		alc.printListSize();
+		alc.printGivenItem("Ram");
 	}
 }

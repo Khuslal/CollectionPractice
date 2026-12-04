@@ -28,4 +28,8 @@ public class ArrayListCode {
 	public void printListSize() {
 		System.out.println("ArrayList Size: "+list.size());
 	}
+	
+	public void printGivenItem(String item) {
+		System.out.println(list.contains(item));
+	}
 }
