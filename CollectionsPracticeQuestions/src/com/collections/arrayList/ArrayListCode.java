@@ -1,0 +1,23 @@
+package com.collections.arrayList;
+
+import java.util.ArrayList;
+
+public class ArrayListCode {
+	private ArrayList<String> list;
+
+	public ArrayListCode() {
+		this.list = new ArrayList<>();
+	}
+	
+	public void addItem(String item) {
+		list.add(item);
+	}
+	
+	public void printList() {
+		System.out.println("List items : "+ list);
+	}
+	
+	public void removeList(String item) {
+		list.remove(item);
+	}
+}
