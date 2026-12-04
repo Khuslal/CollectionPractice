@@ -30,6 +30,10 @@ public class ArrayListCode {
 	}
 	
 	public void printGivenItem(String item) {
-		System.out.println(list.contains(item));
+		if(list.contains(item)) {
+			System.out.println("Item Length: " + item.length());
+			System.out.println("First and Last of: "+item);
+			System.out.println(item.charAt(0)+" and "+ item.charAt(item.length()-1));
+		}
 	}
 }
