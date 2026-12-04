@@ -24,4 +24,8 @@ public class ArrayListCode {
 	public void removeListByValue(int val) {
 		list.remove(val);
 	}
+	
+	public void printListSize() {
+		System.out.println("ArrayList Size: "+list.size());
+	}
 }
