@@ -6,13 +6,14 @@ public class Main {
 	public static void main(String[] args) {
 		ArrayListCode alc = new ArrayListCode();
 		alc.addItem("Sita");
-		alc.addItem("Nepal");
 		alc.addItem("Ram");
+		alc.addItem("Laxman");
+		alc.addItem("Bharat");
 		
 		alc.printList();
-		
-		alc.removeList("Nepal");
-		
+		alc.removeList("Laxman");
+		alc.printList();
+		alc.removeListByValue(2);
 		alc.printList();
 	}
 }

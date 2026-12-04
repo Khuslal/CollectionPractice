@@ -20,4 +20,8 @@ public class ArrayListCode {
 	public void removeList(String item) {
 		list.remove(item);
 	}
+	
+	public void removeListByValue(int val) {
+		list.remove(val);
+	}
 }
