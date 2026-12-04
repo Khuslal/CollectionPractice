@@ -14,8 +14,11 @@ public class Main {
 		alc.removeList("Laxman");
 		alc.printList();
 		alc.removeListByValue(2);
+		alc.addItem("Sita");
 		alc.printList();
 		alc.printListSize();
 		alc.printGivenItem("Sita");
+		alc.printList();
+		alc.findFirstAndLastIndex("Sita");
 	}
 }
