@@ -37,18 +37,25 @@ public class ArrayListCode {
 		}
 	}
 
-	public void findFirstAndLastIndex(String item) {
+	public void findFirstAndLastOccurrence(String item) {
 
 		if (list.indexOf(item) == -1) {
 			System.out.println(item + " is not in the list.");
 		} else {
 			// First occurrence : same item at [n]th index at 1st position in ArrayList
 			// Last occurrence : same item at [n]th index at last position in ArrayList
-			// ["Nepal", "Japan", "Us", "Japan", "Japan"] 
+			// ["Nepal", "Japan", "Us", "Japan", "Japan"]
 			// here, Index of Japan at: 1st occurrence = [1], and last occurrence = [4]
-			
-			System.out.println("First index of " + item + ": " + list.indexOf(item));
-			System.out.println("Last index of " + item + ": " + list.lastIndexOf(item));
+
+			System.out.print("First occurrence of " + item + ": " + list.indexOf(item));
+			System.out.println(", Last occurrence of " + item + ": " + list.lastIndexOf(item));
+		}
+	}
+
+	// iterate a list using for loop
+	public void forLoop() {
+		for (int i = 0; i < list.size(); i++) {
+			System.out.println(list.get(i));
 		}
 	}
 

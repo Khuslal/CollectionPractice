@@ -9,7 +9,7 @@ public class Main {
 		alc.addItem("Ram");
 		alc.addItem("Laxman");
 		alc.addItem("Bharat");
-		
+
 		alc.printList();
 		alc.removeList("Laxman");
 		alc.printList();
@@ -19,6 +19,7 @@ public class Main {
 		alc.printListSize();
 		alc.printGivenItem("Sita");
 		alc.printList();
-		alc.findFirstAndLastIndex("Sita");
+		alc.findFirstAndLastOccurrence("Sita");
+		alc.forLoop();
 	}
 }
