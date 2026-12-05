@@ -65,5 +65,10 @@ public class ArrayListCode {
 			System.out.println(lists);
 		}
 	}
+	
+	// iterate a list using for each with lambda
+	public void forEach() {
+		list.forEach(lists -> System.out.println(lists));
+	}
 
 }
