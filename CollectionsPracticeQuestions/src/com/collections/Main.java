@@ -1,6 +1,7 @@
 package com.collections;
 
 import com.collections.arrayList.ArrayListCode;
+import com.collections.arrayList.ArrayToListToArray;
 
 public class Main {
 	public static void main(String[] args) {
@@ -23,5 +24,9 @@ public class Main {
 		alc.forLoop();
 		alc.enhancedforLoop();
 		alc.forEach();
+		
+		ArrayToListToArray atltl = new ArrayToListToArray();
+		atltl.addInsideList("EMBLICA");
+		atltl.arrayToListToArray();
 	}
 }
