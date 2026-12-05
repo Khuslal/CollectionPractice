@@ -21,5 +21,6 @@ public class Main {
 		alc.printList();
 		alc.findFirstAndLastOccurrence("Sita");
 		alc.forLoop();
+		alc.enhancedforLoop();
 	}
 }

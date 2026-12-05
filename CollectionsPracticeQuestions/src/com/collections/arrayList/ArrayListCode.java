@@ -59,4 +59,11 @@ public class ArrayListCode {
 		}
 	}
 
+	// iterate a list using enhanced for loop
+	public void enhancedforLoop() {
+		for (String lists : list) {
+			System.out.println(lists);
+		}
+	}
+
 }
