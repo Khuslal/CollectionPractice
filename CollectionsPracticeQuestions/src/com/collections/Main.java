@@ -2,6 +2,7 @@ package com.collections;
 
 import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
+import com.collections.hashMap.HashMapClass;
 
 public class Main {
 	public static void main(String[] args) {
@@ -28,5 +29,9 @@ public class Main {
 		ArrayToListToArray atltl = new ArrayToListToArray();
 		atltl.addInsideList("EMBLICA");
 		atltl.arrayToListToArray();
+		
+		HashMapClass hmc = new HashMapClass();
+		hmc.addHashMap();
+		hmc.printHashMap();
 	}
 }
