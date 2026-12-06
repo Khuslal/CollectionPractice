@@ -17,11 +17,11 @@ public class HashMapClass {
 		maps.put("Brazil", "Best-Life");
 		maps.put("Switzerland", "Best-Life");
 
-		map.put(24, "Afganistan");
-		map.put(5, "Bhutan");
-		map.put(5, "Denmark");
-		map.put(110, "China");
-		map.put(39, "America");
+		map.put(1180, "Rojan Bajracharya");
+		map.put(1489, "Santosh Parajuli");
+		map.put(1560, "Dhananjay Rathod");
+		map.put(1510, "Chandra Kant Pangeni");
+		map.put(1502, "Ashok Pratap Singh");
 	}
 
 	public void printHashMap() {
@@ -33,14 +33,14 @@ public class HashMapClass {
 
 		System.out.println();
 		// keySet() = key + value
-		for (Integer intRef : map.keySet()) {
-			System.out.println("Key : " + intRef + " | Value : "+ map.get(intRef));
-		}
-
-		System.out.println();
-		// keySet() = key + value
 		for (String stringRef : maps.keySet()) {
 			System.out.println("Key : " + stringRef + " || Value : " + maps.get(stringRef));
+		}
+		
+		System.out.println();
+		// keySet() = key + value
+		for (Integer rollno : map.keySet()) {
+			System.out.println("Rollno. : " + rollno + " | Name : "+ map.get(rollno));
 		}
 	}
 }
