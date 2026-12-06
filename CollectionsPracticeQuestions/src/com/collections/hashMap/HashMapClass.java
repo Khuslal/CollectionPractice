@@ -7,6 +7,7 @@ public class HashMapClass {
 	Map<Integer, String> map = new HashMap<>(); // Unique-Key
 	Map<String, String> maps = new HashMap<>(); // Unique-Key
 
+	// Adding Key, Value
 	public void addHashMap() {
 
 		// HashMap = Unique Key
@@ -24,6 +25,12 @@ public class HashMapClass {
 		map.put(1502, "Ashok Pratap Singh");
 	}
 
+	// Updating Key, Value
+	public void updateHashMap()
+	{
+		map.replace(1180, "Roshika Bajracharya");
+	}
+	
 	public void printHashMap() {
 		System.out.println();
 		// values() = values
