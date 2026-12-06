@@ -31,6 +31,16 @@ public class HashMapClass {
 		map.replace(1180, "Roshika Bajracharya");
 	}
 	
+	// Removing Key, Value
+		public void removeHashMap()
+		{
+			// remove if key exists
+			map.remove(1489);
+			
+			// remove only if both "key" and "value" exists
+			map.remove(1560, "Dhananjay Chaudhary");
+		}
+	
 	public void printHashMap() {
 		System.out.println();
 		// values() = values

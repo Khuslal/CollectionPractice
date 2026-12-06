@@ -33,6 +33,7 @@ public class Main {
 		HashMapClass hmc = new HashMapClass();
 		hmc.addHashMap();
 		hmc.updateHashMap();
+		hmc.removeHashMap();
 		hmc.printHashMap();
 	}
 }
