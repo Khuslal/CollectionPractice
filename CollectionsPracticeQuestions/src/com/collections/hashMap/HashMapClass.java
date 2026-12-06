@@ -11,6 +11,8 @@ public class HashMapClass {
 	public void addHashMap() {
 
 		// HashMap = Unique Key
+
+		// <String, String>
 		maps.put("Nepal", "Default-Choice");
 		maps.put("Denmark", "Better-Life");
 		maps.put("Brazil", "Good-Life");
@@ -18,6 +20,7 @@ public class HashMapClass {
 		maps.put("Brazil", "Best-Life");
 		maps.put("Switzerland", "Best-Life");
 
+		// <Integer, String>
 		map.put(1180, "Rojan Bajracharya");
 		map.put(1489, "Santosh Parajuli");
 		map.put(1560, "Dhananjay Rathod");
@@ -26,26 +29,37 @@ public class HashMapClass {
 	}
 
 	// Updating Key, Value
-	public void updateHashMap()
-	{
+	public void updateHashMap() {
 		map.replace(1180, "Roshika Bajracharya");
 	}
-	
+
 	// Removing Key, Value
-		public void removeHashMap()
-		{
-			// remove if key exists
-			map.remove(1489);
-			
-			// remove only if both "key" and "value" exists
-			map.remove(1560, "Dhananjay Chaudhary");
+	public void removeHashMap() {
+		// remove if key exists
+		map.remove(1489);
+
+		// remove only if both "key" and "value" exists
+		map.remove(1560, "Dhananjay Chaudhary");
+	}
+
+	// putIfAbsent()
+	public void putIfAbsent() {
+		String existingKey = map.putIfAbsent(1183, "Roshika Bajracharya");
+		if (existingKey == null) {
+			System.out.println();
+			System.out.println("The key in the HashMap does not exists and hence new value added.");
+			printHashMap();
+		} else {
+			System.out.println("The key for the value " + existingKey + " exists.");
 		}
-	
+	}
+
+	// Print HashMap's Key Value
 	public void printHashMap() {
 		System.out.println();
 		// values() = values
 		for (String ref : map.values()) {
-			System.out.print("Value Testing : " + ref+" | ");
+			System.out.print("Value Testing : " + ref + " | ");
 		}
 
 		System.out.println();
@@ -53,11 +67,11 @@ public class HashMapClass {
 		for (String stringRef : maps.keySet()) {
 			System.out.println("Key : " + stringRef + " || Value : " + maps.get(stringRef));
 		}
-		
+
 		System.out.println();
 		// keySet() = key + value
 		for (Integer rollno : map.keySet()) {
-			System.out.println("Rollno. : " + rollno + " | Name : "+ map.get(rollno));
+			System.out.println("Rollno. : " + rollno + " | Name : " + map.get(rollno));
 		}
 	}
 }

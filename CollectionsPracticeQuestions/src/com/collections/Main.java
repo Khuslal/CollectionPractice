@@ -35,5 +35,6 @@ public class Main {
 		hmc.updateHashMap();
 		hmc.removeHashMap();
 		hmc.printHashMap();
+		hmc.putIfAbsent();
 	}
 }
