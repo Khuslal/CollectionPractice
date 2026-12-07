@@ -54,15 +54,14 @@ public class HashMapClass {
 		}
 	}
 
-	
 	// getOrDefault()
 	public void getOrDefault() {
 		String val1 = map.getOrDefault(1502, "Riya Tamrakar");
 		String val2 = map.getOrDefault(1504, "Riya Tamrakar");
-		System.out.println("The key 1502 exists, so : '"+val1+"' is the return value of that key");
-		System.out.println("The key 1504 doesn't exists, so the default value for this key is set as : '"+val2+"'");
+		System.out.println("The key 1502 exists, so : '" + val1 + "' is the return value of that key");
+		System.out.println("The key 1504 doesn't exists, so the default value for this key is set as : '" + val2 + "'");
 	}
-	
+
 	// Print HashMap's Key Value
 	public void printHashMap() {
 		System.out.println();
@@ -82,5 +81,20 @@ public class HashMapClass {
 		for (Integer rollno : map.keySet()) {
 			System.out.println("Rollno. : " + rollno + " | Name : " + map.get(rollno));
 		}
+	}
+
+	// Iterating a Map using keySet()
+	public void keySet() {
+
+	}
+
+	// Iterating a Map using values()
+	public void values() {
+
+	}
+
+	// Iterating a Map using entrySet()
+	public void entrySet() {
+
 	}
 }
