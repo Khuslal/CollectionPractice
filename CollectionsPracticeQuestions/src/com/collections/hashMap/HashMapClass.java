@@ -1,5 +1,6 @@
 package com.collections.hashMap;
 
+import java.util.Collection;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
@@ -86,15 +87,18 @@ public class HashMapClass {
 
 	// Iterating a Map using keySet()
 	public void keySet() {
-		Set<Integer> value = map.keySet();
-		for(Integer val : value) {
-			System.out.println("Key: "+val);
+		Set<Integer> keys = map.keySet();
+		for(Integer key : keys) {
+			System.out.println("Key: "+key);
 		}
 	}
 
 	// Iterating a Map using values()
 	public void values() {
-
+		Collection<String> values = map.values();
+		for(String value : values) {
+			System.out.println("Value: "+value);
+		}
 	}
 
 	// Iterating a Map using entrySet()

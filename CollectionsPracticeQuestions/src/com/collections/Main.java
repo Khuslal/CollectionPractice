@@ -38,5 +38,7 @@ public class Main {
 		hmc.putIfAbsent();
 		hmc.getOrDefault();
 		hmc.keySet();
+		hmc.values();
+		hmc.entrySet();
 	}
 }
