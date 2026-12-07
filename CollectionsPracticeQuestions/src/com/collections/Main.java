@@ -37,5 +37,6 @@ public class Main {
 		hmc.printHashMap();
 		hmc.putIfAbsent();
 		hmc.getOrDefault();
+		hmc.keySet();
 	}
 }

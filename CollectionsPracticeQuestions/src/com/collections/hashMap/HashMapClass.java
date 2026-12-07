@@ -2,6 +2,7 @@ package com.collections.hashMap;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Set;
 
 public class HashMapClass {
 	Map<Integer, String> map = new HashMap<>(); // Unique-Key
@@ -85,7 +86,10 @@ public class HashMapClass {
 
 	// Iterating a Map using keySet()
 	public void keySet() {
-
+		Set<Integer> value = map.keySet();
+		for(Integer val : value) {
+			System.out.println("Key: "+val);
+		}
 	}
 
 	// Iterating a Map using values()
