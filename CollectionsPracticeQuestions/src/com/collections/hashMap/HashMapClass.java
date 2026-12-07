@@ -3,6 +3,7 @@ package com.collections.hashMap;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Map.Entry;
 import java.util.Set;
 
 public class HashMapClass {
@@ -103,6 +104,9 @@ public class HashMapClass {
 
 	// Iterating a Map using entrySet()
 	public void entrySet() {
-
+		Set<Entry<Integer, String>> entrySet = map.entrySet();
+		for(Entry<Integer, String> set : entrySet) {
+			System.out.println("EntrySet : "+set);
+		}
 	}
 }
