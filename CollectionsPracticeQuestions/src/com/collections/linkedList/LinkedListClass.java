@@ -10,6 +10,11 @@ public class LinkedListClass {
 		music.add("Lag Jaa Gale");
 	}
 	
+	// addFirst()
+		public void addFirst(){
+			music.addFirst("Sawan Aaya");
+		}
+	
 	// Printing LinkedList Elements
 	public void printElements() {
 		for(String m : music) {

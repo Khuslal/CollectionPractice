@@ -44,6 +44,7 @@ public class Main {
 		
 		LinkedListClass llc = new LinkedListClass();
 		llc.addElements();
+		llc.addFirst();
 		llc.printElements();
 	}
 }
