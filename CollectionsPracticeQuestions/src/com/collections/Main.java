@@ -47,6 +47,7 @@ public class Main {
 		llc.addFirst();
 		llc.addLast();
 		llc.removeFirst();
+		llc.removeLast();
 		llc.printElements();
 	}
 }
