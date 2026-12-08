@@ -3,6 +3,7 @@ package com.collections;
 import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
 import com.collections.hashMap.HashMapClass;
+import com.collections.linkedList.LinkedListClass;
 
 public class Main {
 	public static void main(String[] args) {
@@ -40,5 +41,9 @@ public class Main {
 		hmc.keySet();
 		hmc.values();
 		hmc.entrySet();
+		
+		LinkedListClass llc = new LinkedListClass();
+		llc.addElements();
+		llc.printElements();
 	}
 }

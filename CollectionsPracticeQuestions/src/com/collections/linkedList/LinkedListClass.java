@@ -1,5 +1,19 @@
 package com.collections.linkedList;
 
+import java.util.LinkedList;
+
 public class LinkedListClass {
+	LinkedList<String> music = new LinkedList<>();
 	
+	// add elements in linked list
+	public void addElements(){
+		music.add("Lag Jaa Gale");
+	}
+	
+	// Printing LinkedList Elements
+	public void printElements() {
+		for(String m : music) {
+			System.out.println(m);
+		}
+	}
 }
