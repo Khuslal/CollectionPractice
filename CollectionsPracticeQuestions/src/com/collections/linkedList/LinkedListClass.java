@@ -4,20 +4,25 @@ import java.util.LinkedList;
 
 public class LinkedListClass {
 	LinkedList<String> music = new LinkedList<>();
-	
+
 	// add elements in linked list
-	public void addElements(){
+	public void addElements() {
 		music.add("Lag Jaa Gale");
 	}
-	
+
 	// addFirst()
-		public void addFirst(){
-			music.addFirst("Sawan Aaya");
-		}
-	
+	public void addFirst() {
+		music.addFirst("Sawan Aaya");
+	}
+
+	// addLast()
+	public void addLast() {
+		music.addLast("Mera Jindagi Ke Malik");
+	}
+
 	// Printing LinkedList Elements
 	public void printElements() {
-		for(String m : music) {
+		for (String m : music) {
 			System.out.println(m);
 		}
 	}
