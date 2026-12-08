@@ -49,6 +49,7 @@ public class Main {
 		llc.removeFirst();
 		llc.removeLast();
 		llc.peek();
+		llc.poll();
 		llc.printElements();
 	}
 }
