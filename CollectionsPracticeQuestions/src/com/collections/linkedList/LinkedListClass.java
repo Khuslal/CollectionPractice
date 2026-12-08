@@ -29,6 +29,11 @@ public class LinkedListClass {
 	public void removeLast() {
 		music.removeLast();
 	}
+	
+	//  retrieves the first element without removing it
+		public void peek() {
+			music.peek();
+		}
 
 	// Printing LinkedList Elements
 	public void printElements() {
