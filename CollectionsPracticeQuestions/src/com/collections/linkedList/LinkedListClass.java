@@ -1,5 +1,5 @@
 package com.collections.linkedList;
 
-public class LinkedList {
+public class LinkedListClass {
 	
 }
