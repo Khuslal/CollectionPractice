@@ -19,6 +19,11 @@ public class LinkedListClass {
 	public void addLast() {
 		music.addLast("Mera Jindagi Ke Malik");
 	}
+	
+	// removeFirst()
+		public void removeFirst() {
+			music.removeFirst();
+		}
 
 	// Printing LinkedList Elements
 	public void printElements() {
