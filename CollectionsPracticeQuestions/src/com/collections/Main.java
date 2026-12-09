@@ -2,6 +2,7 @@ package com.collections;
 
 import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
+import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LinkedListClass;
 
@@ -51,5 +52,9 @@ public class Main {
 		llc.peek();
 		llc.poll();
 		llc.printElements();
+		
+		RemoveDuplicateFromArrayListInteger rdfal = new RemoveDuplicateFromArrayListInteger();
+		rdfal.addArrayList();
+		rdfal.autoRemoveArrayList();
 	}
 }
