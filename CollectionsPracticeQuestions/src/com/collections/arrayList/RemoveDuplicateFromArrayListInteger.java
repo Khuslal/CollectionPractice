@@ -14,6 +14,7 @@ public class RemoveDuplicateFromArrayListInteger {
 		list.add(65);
 		list.add(34);
 		list.add(65);
+		list.add(24);
 		for (Integer x : list) {
 			System.out.println(x);
 		}
