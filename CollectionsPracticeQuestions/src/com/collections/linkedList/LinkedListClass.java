@@ -35,7 +35,7 @@ public class LinkedListClass {
 		music.peek();
 	}
 
-	// retrieves and removes the first element
+	// poll() removes the first element
 	public void poll() {
 		music.poll();
 	}
