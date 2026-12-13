@@ -3,6 +3,7 @@ package com.collections;
 import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
+import com.collections.arrayList.ReverseArrayListManually;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
@@ -59,9 +60,13 @@ public class Main {
 //		rdfal.autoRemoveArrayList();
 		
 		LargestSmallestAndSecondLargestElement lsasl = new LargestSmallestAndSecondLargestElement();
-		lsasl.addToList();
-		lsasl.findLargestElement();
-		lsasl.findSmallestElement();
-		lsasl.findSecondLargestElement();
+//		lsasl.addToList();
+//		lsasl.findLargestElement();
+//		lsasl.findSmallestElement();
+//		lsasl.findSecondLargestElement();
+		
+		ReverseArrayListManually ralm = new ReverseArrayListManually();
+		ralm.addList();
+		ralm.reverseArray();		
 	}
 }
