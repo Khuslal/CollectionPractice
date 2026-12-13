@@ -4,57 +4,62 @@ import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.hashMap.HashMapClass;
+import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
 
 public class Main {
 	public static void main(String[] args) {
 		ArrayListCode alc = new ArrayListCode();
-		alc.addItem("Sita");
-		alc.addItem("Ram");
-		alc.addItem("Laxman");
-		alc.addItem("Bharat");
-
-		alc.printList();
-		alc.removeList("Laxman");
-		alc.printList();
-		alc.removeListByValue(2);
-		alc.addItem("Sita");
-		alc.printList();
-		alc.printListSize();
-		alc.printGivenItem("Sita");
-		alc.printList();
-		alc.findFirstAndLastOccurrence("Sita");
-		alc.forLoop();
-		alc.enhancedforLoop();
-		alc.forEach();
-		
+//		alc.addItem("Sita");
+//		alc.addItem("Ram");
+//		alc.addItem("Laxman");
+//		alc.addItem("Bharat");
+//
+//		alc.printList();
+//		alc.removeList("Laxman");
+//		alc.printList();
+//		alc.removeListByValue(2);
+//		alc.addItem("Sita");
+//		alc.printList();
+//		alc.printListSize();
+//		alc.printGivenItem("Sita");
+//		alc.printList();
+//		alc.findFirstAndLastOccurrence("Sita");
+//		alc.forLoop();
+//		alc.enhancedforLoop();
+//		alc.forEach();
+//		
 		ArrayToListToArray atltl = new ArrayToListToArray();
-		atltl.addInsideList("EMBLICA");
-		atltl.arrayToListToArray();
-		
+//		atltl.addInsideList("EMBLICA");
+//		atltl.arrayToListToArray();
+//		
 		HashMapClass hmc = new HashMapClass();
-		hmc.addHashMap();
-		hmc.updateHashMap();
-		hmc.removeHashMap();
-		hmc.printHashMap();
-		hmc.putIfAbsent();
-		hmc.getOrDefault();
-		hmc.keySet();
-		hmc.values();
-		hmc.entrySet();
-		
+//		hmc.addHashMap();
+//		hmc.updateHashMap();
+//		hmc.removeHashMap();
+//		hmc.printHashMap();
+//		hmc.putIfAbsent();
+//		hmc.getOrDefault();
+//		hmc.keySet();
+//		hmc.values();
+//		hmc.entrySet();
+//		
 		LinkedListClass llc = new LinkedListClass();
-		llc.addElements();
-		llc.addFirst();
-		llc.addLast();
-		llc.removeFirst();
-		llc.removeLast();
-		llc.peek();
-		llc.poll();
-		llc.printElements();
-		
+//		llc.addElements();
+//		llc.addFirst();
+//		llc.addLast();
+//		llc.removeFirst();
+//		llc.removeLast();
+//		llc.peek();
+//		llc.poll();
+//		llc.printElements();
+//		
 		RemoveDuplicateFromArrayListInteger rdfal = new RemoveDuplicateFromArrayListInteger();
-		rdfal.addArrayList();
-		rdfal.autoRemoveArrayList();
+//		rdfal.addArrayList();
+//		rdfal.autoRemoveArrayList();
+		
+		LargestSmallestAndSecondLargestElement lsasl = new LargestSmallestAndSecondLargestElement();
+		lsasl.addToList();
+		lsasl.findLargestElement();
 	}
 }
