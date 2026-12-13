@@ -30,4 +30,9 @@ public class ReverseArrayListManually {
 		}
 		System.out.println(list);
 	}
+	
+	// reverse array list
+	public void reverseArrayList() {
+		System.out.println(list.reversed());
+	}
 }

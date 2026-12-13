@@ -67,6 +67,8 @@ public class Main {
 		
 		ReverseArrayListManually ralm = new ReverseArrayListManually();
 		ralm.addList();
-		ralm.reverseArray();		
+		ralm.reverseArray();
+		ralm.reverseArrayList();
+		
 	}
 }
