@@ -11,7 +11,7 @@ public class LargestSmallestAndSecondLargestElement {
 	public void addToList() {
 		list.add(45);
 		list.add(65);
-		list.add(19);
+		list.add(20);
 		list.add(21);
 		list.add(65);
 		list.add(19);
@@ -36,6 +36,27 @@ public class LargestSmallestAndSecondLargestElement {
 			System.out.println("The greatest value which repeats " + "are : " + x + " with count : " + count);
 		} else {
 			System.out.println("The greatest value is : " + x);
+		}
+	}
+	
+	// find smallest
+	public void findSmallestElement() {
+
+		int s = Integer.MAX_VALUE;
+		int count = 0;
+		for (Integer i : list) {
+			if (i < s) {
+				s = i;
+				count = 1;
+			} else if (i == s) {
+				count++;
+			}
+		}
+
+		if (count > 1) {
+			System.out.println("The smallest value which repeats " + "are : " + s + " with count : " + count);
+		} else {
+			System.out.println("The smallest value is : " + s);
 		}
 	}
 }
