@@ -62,5 +62,6 @@ public class Main {
 		lsasl.addToList();
 		lsasl.findLargestElement();
 		lsasl.findSmallestElement();
+		lsasl.findSecondLargestElement();
 	}
 }

@@ -14,6 +14,7 @@ public class LargestSmallestAndSecondLargestElement {
 		list.add(20);
 		list.add(21);
 		list.add(65);
+		list.add(45);
 		list.add(19);
 		System.out.println(list);
 	}
@@ -21,21 +22,21 @@ public class LargestSmallestAndSecondLargestElement {
 	// find largest
 	public void findLargestElement() {
 
-		int x = 0;
+		int l = 0;
 		int count = 0;
 		for (Integer i : list) {
-			if (i > x) {
-				x = i;
+			if (i > l) {
+				l = i;
 				count = 1;
-			} else if (i == x) {
+			} else if (i == l) {
 				count++;
 			}
 		}
 
 		if (count > 1) {
-			System.out.println("The greatest value which repeats " + "are : " + x + " with count : " + count);
+			System.out.println("The largest value which repeats " + "are : " + l + " with count : " + count);
 		} else {
-			System.out.println("The greatest value is : " + x);
+			System.out.println("The largest value is : " + l);
 		}
 	}
 	
@@ -57,6 +58,29 @@ public class LargestSmallestAndSecondLargestElement {
 			System.out.println("The smallest value which repeats " + "are : " + s + " with count : " + count);
 		} else {
 			System.out.println("The smallest value is : " + s);
+		}
+	}
+	
+	// find second-largest
+	public void findSecondLargestElement() {
+
+		int l = Integer.MIN_VALUE;
+		int sl = Integer.MIN_VALUE;
+		int count = 0;
+		for (Integer num : list) {
+			if (num > l) {
+				sl = l;
+				count = 1;
+				l = num;
+			} else if (num == sl) {
+				count++;
+			}
+		}
+
+		if (count > 1) {
+			System.out.println("The 2nd largest value which repeats " + "are : " + sl + " with count : " + count);
+		} else {
+			System.out.println("The 2nd largest value is : " + sl);
 		}
 	}
 }
