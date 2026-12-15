@@ -4,6 +4,7 @@ import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.arrayList.ReverseArrayListManually;
+import com.collections.hashMap.CountFrequencyOfEachWord;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
@@ -66,9 +67,12 @@ public class Main {
 //		lsasl.findSecondLargestElement();
 		
 		ReverseArrayListManually ralm = new ReverseArrayListManually();
-		ralm.addList();
-		ralm.reverseArray();
-		ralm.reverseArrayList();
+//		ralm.addList();
+//		ralm.reverseArray();
+//		ralm.reverseArrayList();
+		
+		CountFrequencyOfEachWord cfoew = new CountFrequencyOfEachWord();
+		cfoew.countFrequency();
 		
 	}
 }
