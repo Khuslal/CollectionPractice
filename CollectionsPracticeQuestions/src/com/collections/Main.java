@@ -5,6 +5,7 @@ import com.collections.arrayList.ArrayToListToArray;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.arrayList.ReverseArrayListManually;
 import com.collections.hashMap.CountFrequencyOfEachWord;
+import com.collections.hashMap.FirstNonRepeatingChar;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
@@ -72,7 +73,10 @@ public class Main {
 //		ralm.reverseArrayList();
 		
 		CountFrequencyOfEachWord cfoew = new CountFrequencyOfEachWord();
-		cfoew.countFrequency();
+//		cfoew.countFrequency();
+		
+		FirstNonRepeatingChar fnrc = new FirstNonRepeatingChar();
+		fnrc.findFirstNonRepeatingChar();
 		
 	}
 }
