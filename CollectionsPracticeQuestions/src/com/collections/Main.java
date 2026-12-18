@@ -9,6 +9,7 @@ import com.collections.hashMap.FirstNonRepeatingChar;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
+import com.collections.linkedList.MergeLists;
 
 public class Main {
 	public static void main(String[] args) {
@@ -76,7 +77,10 @@ public class Main {
 //		cfoew.countFrequency();
 		
 		FirstNonRepeatingChar fnrc = new FirstNonRepeatingChar();
-		fnrc.findFirstNonRepeatingChar();
+//		fnrc.findFirstNonRepeatingChar();
+		
+		MergeLists ml = new MergeLists();
+		ml.addList();
 		
 	}
 }
