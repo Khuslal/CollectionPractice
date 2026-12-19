@@ -16,17 +16,17 @@ public class RemoveAllEvenNumberFromAList {
 		System.out.println(list);
 
 		// 1. removing even number from list using for loop;
-		for (int i = list.size() - 1; i >= 0; i--) {
-
-			if (list.get(i) % 2 == 0) {
-				list.remove(i);
-			}
-		}
+//		for (int i = list.size() - 1; i >= 0; i--) {
+//
+//			if (list.get(i) % 2 == 0) {
+//				list.remove(i);
+//			}
+//		}
 
 		// After Removing Even Numbers
-		list.forEach(x -> {
-			System.out.println(x);
-		});
+//		list.forEach(x -> {
+//			System.out.println(x);
+//		});
 
 		// 2. removing even number from list using iterator.remove();
 //		Iterator<Integer> iterator = list.iterator();
@@ -40,11 +40,11 @@ public class RemoveAllEvenNumberFromAList {
 //		});
 
 		// 3. removing even number from list using list.removeIf();
-//		list.removeIf(x -> x % 2 == 0);
-//
-//		list.forEach(x -> {
-//			System.out.println(x);
-//		});
+		list.removeIf(x -> x % 2 == 0);
+
+		list.forEach(x -> {
+			System.out.println(x);
+		});
 
 	}
 }
