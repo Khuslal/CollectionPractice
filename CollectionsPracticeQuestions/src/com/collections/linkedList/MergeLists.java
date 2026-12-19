@@ -6,7 +6,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class MergeLists {
-	public void addList() {
+	public static void addList() {
 		List<Integer> list1 = new ArrayList<>();
 		list1.add(34);
 		list1.add(54);

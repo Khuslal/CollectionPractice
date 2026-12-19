@@ -2,6 +2,7 @@ package com.collections;
 
 import com.collections.arrayList.ArrayListCode;
 import com.collections.arrayList.ArrayToListToArray;
+import com.collections.arrayList.RemoveAllEvenNumberFromAList;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.arrayList.ReverseArrayListManually;
 import com.collections.hashMap.CountFrequencyOfEachWord;
@@ -79,8 +80,12 @@ public class Main {
 		FirstNonRepeatingChar fnrc = new FirstNonRepeatingChar();
 //		fnrc.findFirstNonRepeatingChar();
 		
-		MergeLists ml = new MergeLists();
-		ml.addList();
+//		MergeLists ml = new MergeLists();
+//		ml.addList();
+		// making static method helps to run as below if there is single method to call
+		// without creating an object
+//		MergeLists.addList();
 		
+		RemoveAllEvenNumberFromAList.removeAllEvenNumber();
 	}
 }
