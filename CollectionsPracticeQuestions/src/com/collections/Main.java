@@ -6,6 +6,7 @@ import com.collections.arrayList.RemoveAllEvenNumberFromAList;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.arrayList.ReverseArrayListManually;
 import com.collections.hashMap.CountFrequencyOfEachWord;
+import com.collections.hashMap.EmployeeSalary;
 import com.collections.hashMap.FirstNonRepeatingChar;
 import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
@@ -86,6 +87,9 @@ public class Main {
 		// without creating an object
 //		MergeLists.addList();
 		
-		RemoveAllEvenNumberFromAList.removeAllEvenNumber();
+//		RemoveAllEvenNumberFromAList.removeAllEvenNumber();
+		
+		EmployeeSalary es = new EmployeeSalary();
+		es.addEmployeeSalary();
 	}
 }
