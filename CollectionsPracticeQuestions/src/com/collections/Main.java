@@ -12,6 +12,7 @@ import com.collections.hashMap.HashMapClass;
 import com.collections.linkedList.LargestSmallestAndSecondLargestElement;
 import com.collections.linkedList.LinkedListClass;
 import com.collections.linkedList.MergeLists;
+import com.collections.linkedhashmap.SortByKeyAndThenByValue;
 
 public class Main {
 	public static void main(String[] args) {
@@ -90,6 +91,9 @@ public class Main {
 //		RemoveAllEvenNumberFromAList.removeAllEvenNumber();
 		
 		EmployeeSalary es = new EmployeeSalary();
-		es.addEmployeeSalary();
+//		es.addEmployeeSalary();
+		
+		SortByKeyAndThenByValue skv = new SortByKeyAndThenByValue();
+		skv.sortByKey();
 	}
 }
