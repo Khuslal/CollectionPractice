@@ -94,6 +94,6 @@ public class Main {
 //		es.addEmployeeSalary();
 		
 		SortByKeyAndThenByValue skv = new SortByKeyAndThenByValue();
-		skv.sortByKey();
+		skv.addHashMap();
 	}
 }

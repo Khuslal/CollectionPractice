@@ -3,7 +3,7 @@ package com.collections.linkedhashmap;
 import java.util.HashMap;
 
 public class SortByKeyAndThenByValue {
-	public void sortByKey() {
+	public void addHashMap() {
 		HashMap<String, Integer> map = new HashMap<>();
 		map.put("Santosh", 31);
 		map.put("Rakesh", 36);
