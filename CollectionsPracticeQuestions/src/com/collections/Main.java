@@ -5,6 +5,7 @@ import com.collections.arrayList.ArrayToListToArray;
 import com.collections.arrayList.RemoveAllEvenNumberFromAList;
 import com.collections.arrayList.RemoveDuplicateFromArrayListInteger;
 import com.collections.arrayList.ReverseArrayListManually;
+import com.collections.groupalistofstring.GroupAListOfString;
 import com.collections.hashMap.CountFrequencyOfEachWord;
 import com.collections.hashMap.EmployeeSalary;
 import com.collections.hashMap.FirstNonRepeatingChar;
@@ -94,6 +95,9 @@ public class Main {
 //		es.addEmployeeSalary();
 		
 		SortByKeyAndThenByValue skv = new SortByKeyAndThenByValue();
-		skv.sortByKeyAndValue();
+//		skv.sortByKeyAndValue();
+		
+		GroupAListOfString gls = new GroupAListOfString();
+		gls.groupAListOfString();
 	}
 }
